@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "471812033140",
+    "project_id": "medibox-c62cc",
+    "storage_bucket": "medibox-c62cc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:471812033140:android:63646d26f71ee3e2fcdf21",
+        "android_client_info": {
+          "package_name": "com.example.internship_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABJrsO5FXB22Fi2AMxuZjKYtyoPBn38Lo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
